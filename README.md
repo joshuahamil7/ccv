@@ -33,7 +33,7 @@ sudo cp ccv /usr/local/bin/
 
 ## Why Use It?
 
-· Handles files Excel can't open (millions of rows)
+· Handles large Excel files (millions of rows)
 · Script monthly tasks instead of clicking around
 · Works with CSVs, Excel files, bank statements
 
